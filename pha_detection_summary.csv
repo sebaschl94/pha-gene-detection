@@ -1,0 +1,9 @@
+Genome,Gene,Total_sequences,Sequences_found,Detection_rate_pct,Mean_GC_pct,Mean_length_bp
+B. plantarii,Tiolasa,5,0,0.0,67.926,1187.4
+B. plantarii,phaA,5,0,0.0,66.188,781.8
+B. plantarii,phaB,2,0,0.0,62.440000000000005,745.5
+B. plantarii,phaC,2,0,0.0,62.295,1765.5
+P. sacchari,Tiolasa,5,5,100.0,67.926,1187.4
+P. sacchari,phaA,5,5,100.0,66.188,781.8
+P. sacchari,phaB,2,2,100.0,62.440000000000005,745.5
+P. sacchari,phaC,2,2,100.0,62.295,1765.5
